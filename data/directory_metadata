@@ -1,7 +1,7 @@
 This directory contains the data files used for this project. 
 There is 1 data file stored locally in
 csv format. These files contain information about
-armed forces data. The purpose of this directory
+the US Armed Forces. The purpose of this directory
 is to organize and store the raw data used for data wrangling,
 analysis, and visualization. The original data files
 are excluded from the remote GitHub repository using the
