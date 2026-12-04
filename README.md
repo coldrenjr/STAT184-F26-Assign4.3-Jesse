@@ -45,3 +45,23 @@ final_group_rank_data <- left_join(
 ) %>%
   select(pay_grade, gender, rank, branch, total)
 ```
+## Results
+
+The final result of this assignment was two combined
+datasets containing information about U.S. Armed Forces
+personnel and their corresponding military ranks.
+
+The first dataset, `final_group_rank_data`, contains
+personnel counts organized by pay grade, gender, rank,
+and military branch. The second dataset,
+`final_individual_rank_data`, contains one row for each
+individual service member.
+
+Through this assignment, I gained experience with data
+cleaning, data wrangling, web scraping, and joining
+datasets. These skills will be useful in future assignments
+that require combining data from multiple sources.
+
+### Final Grouped Dataset
+
+![Final Grouped Dataset](grouped_dataset.png)
