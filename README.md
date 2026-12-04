@@ -65,3 +65,11 @@ that require combining data from multiple sources.
 ### Final Grouped Dataset
 
 ![Final Grouped Dataset](grouped_dataset.png)
+
+## Contact
+
+For any questions or additional information regarding this
+repository or Assignment 2.3, please contact me using
+my Penn State email address.
+
+- **jrc7090@psu.edu**
